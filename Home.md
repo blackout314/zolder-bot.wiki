@@ -1,3 +1,4 @@
 Welcome to the zolder-bot wiki!
 
-[install](install)
+* [setup bot](setup)
+* [install](install)
